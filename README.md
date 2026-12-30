@@ -20,4 +20,4 @@ This link page was created for a demo book store, so customers can easily order.
 
 # Note
 
-Everything in this card is for demo only.
+Everything in this page is for demo only.
