@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*outline: 1px solid darkblue;*/
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  transition: 0.3s;
+}
+
+html {
+  height: 100%;
+}
+
+.content-holder {
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 2rem;
+  padding: 1rem 0 0;
+  box-shadow: 0 3px 10px #A2CCFC;
+}
+
+body {
+  width: 100%;
+  max-width: 600px;
+  min-height: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  font-family: 'Google Sans', sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+@media (min-width: 600px) {
+  header {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+header img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 2/1;
+  background: #FFADAD;
+  margin: 0 auto 1rem;
+  border: 2px solid #A2CCFC;
+  border-radius: 16px;
+}
+
+@media (min-width: 600px) {
+  header img {
+    margin: 0 0 1rem;
+    width: 300px;
+  }
+}
+
+.intro {
+  margin: 0 auto;
+}
+
+
+@media (min-width: 600px) {
+  .intro {
+    text-align: left;
+    margin: 0;
+  }
+}
+
+
+.intro h1 {
+  margin-bottom: 0.5rem;
+}
+
+.intro p {
+  color: #605C5C;
+}
+
+hr {
+  margin: 3rem 0;
+  border: none;
+  border-top: 2px solid #A2CCFC;
+}
+
+main {
+  padding: 0 1rem;
+}
+
+.primary-links nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.primary-links nav ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  color: #FFFFFF;
+  background: #1D5FAE;
+  border-radius: 24px;
+  border: 2px solid transparent;
+}
+
+.primary-links nav ul a:hover, .primary-links nav ul a:focus-visible {
+  border: 2px solid #A2CCFC;
+}
+
+.primary-links nav ul a:active {
+  background: #074B96;
+}
+
+.secondary-links nav ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.secondary-links nav ul a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1D5FAE;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.secondary-links nav ul a:hover, .secondary-links nav ul a:focus-visible {
+  color: #FFFFFF;
+  background: #1D5FAE;
+  border: 2px solid #A2CCFC;
+}
+
+.secondary-links nav ul a:active {
+  background: #074B96;
+}
+
+footer {
+  width: 100%;
+  margin: 3rem 0 0;
+  color: #FFFFFF;
+  background: #1D5FAE;
+  padding: 0.75rem;
+}
